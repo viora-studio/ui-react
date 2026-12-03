@@ -2,6 +2,13 @@
 
 Shared React UI components and design system for Viora Studio. This package is framework-agnostic and can be consumed by Next.js, Vite or any React application.
 
+## Preview
+
+Explore the components and see the design system in action:
+
+- [**Live Preview**](https://tpl-viora.rodriaum.com/)
+- [Preview Repository](https://github.com/viora-studio/template-preview)
+
 ## Install
 
 ```bash
