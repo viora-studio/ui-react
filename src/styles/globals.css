@@ -4,6 +4,7 @@
 @import "@fontsource-variable/inter";
 
 @source "../components";
+@source "../lib";
 
 @custom-variant dark (&:is(.dark *));
 
