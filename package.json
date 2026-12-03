@@ -2,6 +2,24 @@
   "name": "@viora-studio/ui-react",
   "version": "0.1.0",
   "description": "Shared React UI components and design system for Viora Studio",
+  "keywords": [
+    "viora",
+    "viora-studio",
+    "react",
+    "react-components",
+    "ui",
+    "design-system",
+    "shadcn",
+    "tailwindcss"
+  ],
+  "homepage": "https://github.com/viora-studio/ui-react#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/viora-studio/ui-react.git"
+  },
+  "bugs": {
+    "url": "https://github.com/viora-studio/ui-react/issues"
+  },
   "license": "MIT",
   "type": "module",
   "sideEffects": [
