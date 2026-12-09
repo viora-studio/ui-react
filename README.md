@@ -1,5 +1,7 @@
 # @viora-studio/ui-react
 
+[![npm version](https://img.shields.io/npm/v/@viora-studio/ui-react?logo=npm)](https://www.npmjs.com/package/@viora-studio/ui-react)
+
 Shared React UI components and design system for Viora Studio. This package is framework-agnostic and can be consumed by Next.js, Vite or any React application.
 
 ## Preview
