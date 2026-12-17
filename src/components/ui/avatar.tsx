@@ -1,6 +1,6 @@
 import * as React from "react"
-import { Avatar as AvatarPrimitive } from "@base-ui/react/avatar"
-import { cn } from "cn"
+import {Avatar as AvatarPrimitive} from "@base-ui/react/avatar"
+import {cn} from "cn"
 
 function Avatar({
   className,
@@ -37,17 +37,25 @@ function AvatarImage({ className, ...props }: AvatarPrimitive.Image.Props) {
 
 function AvatarFallback({
   className,
+  children,
   ...props
 }: AvatarPrimitive.Fallback.Props) {
   return (
-    <AvatarPrimitive.Fallback
+   <AvatarPrimitive.Fallback
       data-slot="avatar-fallback"
       className={cn(
-        "flex size-full items-center justify-center rounded-full bg-muted text-sm text-muted-foreground group-data-[size=sm]/avatar:text-xs",
+        "relative flex size-full items-center justify-center overflow-hidden rounded-full bg-muted text-sm text-muted-foreground",
+        "shadow-[inset_0_1px_0_rgb(255_255_255/0.5),inset_0_-2px_4px_rgb(0_0_0/0.12),0_1px_2px_rgb(0_0_0/0.15)]",
+        "after:pointer-events-none after:absolute after:inset-0 after:rounded-full after:bg-linear-to-b after:from-white/30 after:via-transparent after:to-black/15",
+        "before:pointer-events-none before:absolute before:inset-x-0 before:top-0 before:h-1/2 before:rounded-t-full before:bg-linear-to-b before:from-white/40 before:to-transparent",
+        "dark:shadow-[inset_0_1px_0_rgb(255_255_255/0.15),inset_0_-2px_4px_rgb(0_0_0/0.3),0_1px_2px_rgb(0_0_0/0.4)]",
+        "dark:after:from-white/10 dark:after:to-black/20",
         className
       )}
       {...props}
-    />
+   >
+      <span className="relative z-10">{children}</span>
+   </AvatarPrimitive.Fallback>
   )
 }
 
