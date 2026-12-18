@@ -1,6 +1,6 @@
 {
   "name": "@viora-studio/ui-react",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Shared React UI components and design system for Viora Studio",
   "keywords": [
     "viora",
@@ -12,7 +12,7 @@
     "shadcn",
     "tailwindcss"
   ],
-  "homepage": "https://github.com/viora-studio/ui-react#readme",
+  "homepage": "https://ui.rodriaum.com",
   "repository": {
     "type": "git",
     "url": "https://github.com/viora-studio/ui-react.git"

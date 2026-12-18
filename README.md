@@ -8,7 +8,7 @@ Shared React UI components and design system for Viora Studio. This package is f
 
 Explore the components and see the design system in action:
 
-- [**Live Preview**](https://tpl-viora.rodriaum.com/)
+- [**Live Preview**](https://ui.rodriaum.com)
 - [Preview Repository](https://github.com/viora-studio/template-preview)
 
 ## Install
