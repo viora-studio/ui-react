@@ -41,7 +41,8 @@
   "scripts": {
     "build": "tsup && tailwindcss -i ./src/styles/globals.css -o ./dist/styles.css",
     "typecheck": "tsc --noEmit",
-    "prepublishOnly": "pnpm build"
+    "prepublishOnly": "pnpm build",
+    "publish": "pnpm publish --access public"
   },
   "peerDependencies": {
     "react": ">=18.2.0",
