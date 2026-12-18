@@ -14,9 +14,9 @@ const badgeVariants = cva(
         destructive:
           "bg-destructive/10 text-destructive focus-visible:ring-destructive/20 dark:bg-destructive/20 dark:focus-visible:ring-destructive/40 [a]:hover:bg-destructive/20",
         brand: "bg-brand text-brand-foreground [a]:hover:bg-brand/80",
-        success: "bg-success-tint text-success [a]:hover:bg-success-tint/80",
-        info: "bg-info-tint text-info [a]:hover:bg-info-tint/80",
-        warning: "bg-warning-tint text-warning [a]:hover:bg-warning-tint/80",
+        success: "bg-success-foreground text-success [a]:hover:bg-success-foreground/80",
+        info: "bg-info-foreground text-info [a]:hover:bg-info-foreground/80",
+        warning: "bg-warning-foreground text-warning [a]:hover:bg-warning-foreground/80",
         beta: "border border-dashed border-primary/50 bg-transparent text-primary [a]:hover:bg-primary/10",
         outline:
           "border-border bg-input/30 text-foreground [a]:hover:bg-muted [a]:hover:text-muted-foreground",

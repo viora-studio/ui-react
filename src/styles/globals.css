@@ -30,11 +30,11 @@
     --color-destructive: var(--destructive);
     --color-destructive-strong: var(--destructive-strong);
     --color-success: var(--success);
-    --color-success-tint: var(--success-tint);
+    --color-success-foreground: var(--success-foreground);
     --color-warning: var(--warning);
-    --color-warning-tint: var(--warning-tint);
+    --color-warning-foreground: var(--warning-foreground);
     --color-info: var(--info);
-    --color-info-tint: var(--info-tint);
+    --color-info-foreground: var(--info-foreground);
     --color-accent-foreground: var(--accent-foreground);
     --color-accent: var(--accent);
     --color-muted-foreground: var(--muted-foreground);
@@ -60,8 +60,6 @@
     --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-
-
 :root {
     --background: oklch(1 0 0);
     --foreground: oklch(0.145 0 0);
@@ -82,11 +80,11 @@
     --destructive: oklch(0.577 0.245 27.325);
     --destructive-strong: oklch(0.637 0.237 25.331);
     --success: oklch(59.6% 0.145 163.225);
-    --success-tint: oklch(96.2% 0.043 156.7 / 0.57);
+    --success-foreground: oklch(96.2% 0.043 156.7 / 0.57);
     --info: oklch(68.5% 0.169 237.323);
-    --info-tint: oklch(93.2% 0.032 255.6 / 0.45);
+    --info-foreground: oklch(93.2% 0.032 255.6 / 0.45);
     --warning: oklch(73.9% 0.177 58.2);
-    --warning-tint: oklch(93.1% 0.107 94.6 / 0.2);
+    --warning-foreground: oklch(93.1% 0.107 94.6 / 0.2);
     --border: oklch(0.922 0 0);
     --input: oklch(0.922 0 0);
     --ring: oklch(0.708 0 0);
@@ -105,8 +103,6 @@
     --sidebar-border: oklch(0.922 0 0);
     --sidebar-ring: oklch(0.708 0 0);
 }
-
-
 
 .dark {
     --background: oklch(0.145 0 0);
@@ -128,11 +124,11 @@
     --destructive: oklch(0.704 0.191 22.216);
     --destructive-strong: oklch(0.577 0.245 27.325);
     --success: oklch(76.5% 0.177 163.223);
-    --success-tint: oklch(39.3% 0.096 152.3 / 0.2);
+    --success-foreground: oklch(39.3% 0.096 152.3 / 0.2);
     --info: oklch(68.5% 0.169 237.323);
-    --info-tint: oklch(38% 0.145 265.5 / 0.22);
+    --info-foreground: oklch(38% 0.145 265.5 / 0.22);
     --warning: oklch(64.5% 0.168 50);
-    --warning-tint: oklch(35.3% 0.079 65 / 0.37);
+    --warning-foreground: oklch(35.3% 0.079 65 / 0.37);
     --border: oklch(1 0 0 / 10%);
     --input: oklch(1 0 0 / 15%);
     --ring: oklch(0.556 0 0);
@@ -150,8 +146,6 @@
     --sidebar-border: oklch(1 0 0 / 10%);
     --sidebar-ring: oklch(0.556 0 0);
 }
-
-
 
 @layer base {
   * {
